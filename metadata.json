@@ -1,0 +1,7 @@
+{
+  "name": "Motion XR Haptic Grid",
+  "description": "A Unity-inspired Motion XR demo recreating a haptic interaction grid using React Three Fiber, Drei, and Maath. Features smooth physics-based dampening and interactive lighting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
